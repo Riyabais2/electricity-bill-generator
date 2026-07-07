@@ -158,6 +158,4 @@ This project favors simplicity for learning purposes. A few improvements worth m
 - [ ] Update the JDBC driver reference from the legacy `com.mysql.jdbc.Driver` to `com.mysql.cj.jdbc.Driver`
 - [ ] Add unit tests around bill calculation logic
 
-## 🙌 Credits
 
-Made by **Nina** · July 2026
